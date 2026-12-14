@@ -826,6 +826,73 @@
       border-bottom: 1px solid var(--border);
     }
 
+    @media (max-width: 640px) {
+      .pinout-table {
+        min-width: 0;
+        font-size: 11.5px;
+      }
+      .pinout-table th, .pinout-table td {
+        padding: 9px 6px;
+      }
+      .pinout-table th:nth-child(4), .pinout-table td:nth-child(4) {
+        display: none;
+      }
+    }
+
+    .diagram-quick-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      margin-top: 24px;
+      box-shadow: var(--shadow-sm);
+    }
+    .diagram-quick-title {
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--text);
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .diagram-quick-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+    @media (min-width: 720px) {
+      .diagram-quick-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+    .diagram-quick-btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 11px 12px;
+      border-radius: 10px;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s;
+      text-align: left;
+    }
+    .diagram-quick-btn:hover {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
+    .diagram-quick-badge {
+      color: var(--orange);
+      font-size: 11px;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+
     .pinout-table th {
       background: var(--navy-card);
       color: #fff;
@@ -1473,7 +1540,37 @@
         <div class="section-head">
           <div class="sec-kicker">Wiring Diagram & Pinout</div>
           <h2>HRC 결선 핀아웃 대조표 (일반 vs 크립)</h2>
-          <p>현장 기사님을 위해 팜플렛 공인 결선 번호와 릴레이 기능을 한눈에 비교 정리했습니다. 개별 상세 도면은 상단 제품 카드의 [결선도 보기]에서 다운로드 가능합니다.</p>
+          <p>현장 기사님을 위해 팜플렛 공인 결선 번호와 릴레이 기능을 한눈에 비교 정리했습니다. 아래에서 원하는 모델의 상세 결선도를 바로 보고 다운로드하실 수 있습니다.</p>
+        </div>
+
+        <div class="diagram-quick-box">
+          <div class="diagram-quick-title">⚡ 모델별 결선도 바로 보기 · 고화질 다운로드</div>
+          <div class="diagram-quick-grid">
+            <button type="button" class="diagram-quick-btn" onclick="openProductModal('1s', 'diagram')">
+              <span>1S 일반 6점식</span>
+              <span class="diagram-quick-badge">도면/다운 ↗</span>
+            </button>
+            <button type="button" class="diagram-quick-btn" onclick="openProductModal('2s-2p', 'diagram')">
+              <span>2S-2P 상하크립</span>
+              <span class="diagram-quick-badge">도면/다운 ↗</span>
+            </button>
+            <button type="button" class="diagram-quick-btn" onclick="openProductModal('2s', 'diagram')">
+              <span>2S 올크립</span>
+              <span class="diagram-quick-badge">도면/다운 ↗</span>
+            </button>
+            <button type="button" class="diagram-quick-btn" onclick="openProductModal('1s-ma', 'diagram')">
+              <span>1S-MA 일반 연단동</span>
+              <span class="diagram-quick-badge">도면/다운 ↗</span>
+            </button>
+            <button type="button" class="diagram-quick-btn" onclick="openProductModal('2s-ma', 'diagram')">
+              <span>2S-MA 올크립 연단동</span>
+              <span class="diagram-quick-badge">도면/다운 ↗</span>
+            </button>
+            <button type="button" class="diagram-quick-btn" onclick="openProductModal('1s-t2', 'diagram')">
+              <span>1S-T2 일반 2점식</span>
+              <span class="diagram-quick-badge">도면/다운 ↗</span>
+            </button>
+          </div>
         </div>
 
         <div class="pinout-table-wrap">
