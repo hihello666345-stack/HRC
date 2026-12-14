@@ -806,16 +806,35 @@
 
     .pinout-table-wrap {
       overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius);
       box-shadow: var(--shadow-sm);
-      margin-top: 24px;
+      margin-top: 12px;
+    }
+
+    .table-swipe-hint {
+      display: block;
+      margin-top: 20px;
+      text-align: right;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--accent-text, #93c5fd);
+    }
+
+    @media (min-width: 720px) {
+      .table-swipe-hint {
+        display: none;
+      }
+      .pinout-table-wrap {
+        margin-top: 24px;
+      }
     }
 
     .pinout-table {
       width: 100%;
-      min-width: 600px;
+      min-width: 680px;
       border-collapse: collapse;
       font-size: 13.5px;
       text-align: left;
@@ -824,19 +843,6 @@
     .pinout-table th, .pinout-table td {
       padding: 12px 16px;
       border-bottom: 1px solid var(--border);
-    }
-
-    @media (max-width: 640px) {
-      .pinout-table {
-        min-width: 0;
-        font-size: 11.5px;
-      }
-      .pinout-table th, .pinout-table td {
-        padding: 9px 6px;
-      }
-      .pinout-table th:nth-child(4), .pinout-table td:nth-child(4) {
-        display: none;
-      }
     }
 
     .diagram-quick-box {
@@ -1573,6 +1579,7 @@
           </div>
         </div>
 
+        <div class="table-swipe-hint">← 표를 좌우로 밀어서 전체 열을 확인하세요 →</div>
         <div class="pinout-table-wrap">
           <table class="pinout-table">
             <thead>
