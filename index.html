@@ -35,41 +35,41 @@
     :root {
       --bg: #f4f7fb;
       --surface: #ffffff;
-      --surface-alt: #e8eff8;
-      --navy-dark: #132a4f;
-      --navy: #1d4178;
-      --navy-card: #28559a;
+      --surface-alt: #eef2f8;
+      --navy-dark: #0a192f;
+      --navy: #132a4f;
+      --navy-card: #1d4178;
       --text: #0f172a;
       --text-muted: #475569;
-      --border: #d5e1f0;
-      --accent: #3b82f6;
-      --accent-dark: #2563eb;
-      --accent-soft: rgba(40, 85, 154, 0.12);
-      --orange: #28559a;
+      --border: #dce4f0;
+      --accent: #f59e0b;
+      --accent-dark: #d97706;
+      --accent-soft: rgba(245, 158, 11, 0.12);
+      --orange: #ea580c;
       --danger: #ef4444;
       --ok: #10b981;
-      --blue: #28559a;
-      --shadow-sm: 0 2px 8px rgba(19, 42, 79, 0.06);
-      --shadow-md: 0 10px 25px -5px rgba(19, 42, 79, 0.1), 0 8px 10px -6px rgba(19, 42, 79, 0.05);
-      --shadow-lg: 0 20px 35px -10px rgba(19, 42, 79, 0.15);
+      --blue: #1d4178;
+      --shadow-sm: 0 2px 8px rgba(10, 25, 47, 0.05);
+      --shadow-md: 0 10px 25px -5px rgba(10, 25, 47, 0.08), 0 8px 10px -6px rgba(10, 25, 47, 0.04);
+      --shadow-lg: 0 20px 35px -10px rgba(10, 25, 47, 0.14);
       --radius: 16px;
     }
 
     @media (prefers-color-scheme: dark) {
       :root {
-        --bg: #081326;
-        --surface: #0f203c;
-        --surface-alt: #182f54;
-        --navy-dark: #050d1a;
-        --navy: #0c1a33;
+        --bg: #071120;
+        --surface: #0d1c33;
+        --surface-alt: #162b4d;
+        --navy-dark: #040b16;
+        --navy: #0a192f;
         --navy-card: #1b3a6b;
         --text: #f8fafc;
         --text-muted: #94a3b8;
-        --border: #1e3a66;
-        --accent: #60a5fa;
-        --accent-dark: #3b82f6;
-        --accent-soft: rgba(96, 165, 250, 0.15);
-        --orange: #60a5fa;
+        --border: #1e3557;
+        --accent: #fbbf24;
+        --accent-dark: #f59e0b;
+        --accent-soft: rgba(251, 191, 36, 0.15);
+        --orange: #fb923c;
         --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.35);
         --shadow-md: 0 12px 28px rgba(0, 0, 0, 0.5);
         --shadow-lg: 0 24px 45px rgba(0, 0, 0, 0.65);
@@ -146,9 +146,9 @@
       position: sticky;
       top: 0;
       z-index: 50;
-      background: rgba(29, 65, 120, 0.96);
+      background: rgba(19, 42, 79, 0.96);
       backdrop-filter: blur(12px);
-      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
       color: #fff;
     }
 
@@ -250,14 +250,14 @@
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      background: #ffffff;
-      color: #1d4178;
+      background: linear-gradient(135deg, #f59e0b, #ea580c);
+      color: #ffffff;
       padding: 8px 14px;
       border-radius: 8px;
       text-decoration: none;
       font-size: 13px;
       font-weight: 800;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+      box-shadow: 0 4px 12px rgba(245, 158, 11, 0.3);
       transition: transform 0.15s;
       white-space: nowrap;
     }
@@ -285,13 +285,13 @@
     }
 
     .btn-primary {
-      background: linear-gradient(135deg, #28559a, #1d4178);
+      background: linear-gradient(135deg, #f59e0b, #ea580c);
       color: #ffffff;
-      box-shadow: 0 6px 18px rgba(40, 85, 154, 0.35);
+      box-shadow: 0 6px 18px rgba(234, 88, 12, 0.32);
     }
     .btn-primary:hover {
       transform: translateY(-2px);
-      box-shadow: 0 10px 24px rgba(40, 85, 154, 0.45);
+      box-shadow: 0 10px 24px rgba(234, 88, 12, 0.42);
     }
 
     .btn-secondary {
@@ -313,7 +313,7 @@
 
     /* Hero */
     .hero {
-      background: linear-gradient(160deg, #163361 0%, #28559a 60%, #1d4178 100%);
+      background: linear-gradient(155deg, #0a192f 0%, #132a4f 55%, #1d4178 100%);
       color: #fff;
       padding: 48px 0 64px;
       position: relative;
@@ -324,7 +324,7 @@
       content: "";
       position: absolute;
       inset: 0;
-      background: radial-gradient(circle at 75% 30%, rgba(147, 197, 253, 0.18) 0%, transparent 60%);
+      background: radial-gradient(circle at 75% 30%, rgba(245, 158, 11, 0.13) 0%, transparent 55%);
       pointer-events: none;
     }
 
@@ -367,7 +367,7 @@
     }
 
     .hero h1 span {
-      background: linear-gradient(135deg, #ffffff, #bfdbfe);
+      background: linear-gradient(135deg, #fbbf24, #fb923c);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
     }
@@ -411,7 +411,7 @@
       font-family: "JetBrains Mono", sans-serif;
       font-size: 20px;
       font-weight: 800;
-      color: #93c5fd;
+      color: #fbbf24;
       line-height: 1.1;
       margin-bottom: 4px;
     }
@@ -583,8 +583,8 @@
       position: absolute;
       top: 14px;
       left: 14px;
-      background: var(--navy-card);
-      color: #ffffff;
+      background: var(--navy);
+      color: #fbbf24;
       font-size: 11px;
       font-weight: 700;
       padding: 4px 10px;
@@ -596,9 +596,9 @@
       position: absolute;
       top: 14px;
       right: 14px;
-      background: rgba(40, 85, 154, 0.1);
-      color: var(--navy-card);
-      border: 1px solid rgba(40, 85, 154, 0.28);
+      background: rgba(234, 88, 12, 0.1);
+      color: var(--orange);
+      border: 1px solid rgba(234, 88, 12, 0.28);
       font-size: 11px;
       font-weight: 700;
       padding: 4px 10px;
