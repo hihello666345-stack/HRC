@@ -468,7 +468,7 @@
     .hero-showcase {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
-      align-items: end;
+      align-items: stretch;
       gap: 10px;
       width: 100%;
       padding: 14px 10px;
@@ -497,39 +497,37 @@
 
     .hero-showcase-img {
       width: 100%;
-      max-width: 150px;
-      height: auto;
-      max-height: 155px;
+      aspect-ratio: 3 / 4;
+      background: #ffffff;
+      padding: 6px;
       object-fit: contain;
       filter: drop-shadow(0 15px 25px rgba(0, 0, 0, 0.5));
       border-radius: 10px;
     }
 
-    @media (min-width: 600px) {
-      .hero-showcase-img {
-        height: 220px;
-        max-height: 220px;
-      }
-    }
-
     .hero-showcase-label {
       margin-top: 8px;
-      font-size: 10px;
+      font-size: 9.5px;
+      line-height: 1.45;
       font-weight: 700;
       color: #e2e8f0;
       background: rgba(0, 0, 0, 0.45);
-      padding: 4px 6px;
+      padding: 6px 4px;
       border-radius: 6px;
       border: 1px solid rgba(255, 255, 255, 0.1);
       text-align: center;
       width: 100%;
-      word-break: keep-all;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      white-space: nowrap;
     }
 
     @media (min-width: 600px) {
       .hero-showcase-label {
         font-size: 11px;
-        padding: 4px 10px;
+        padding: 6px 8px;
       }
     }
 
@@ -1389,16 +1387,16 @@
         <div class="hero-visual-wrap">
           <div class="hero-showcase">
             <div class="hero-showcase-item">
-              <img src="images/hrc_t2_card.jpg" alt="HRC-1S-T2 일반 2점식" class="hero-showcase-img" style="height:170px;" />
-              <div class="hero-showcase-label">HRC-1S-T2 일반 2점식</div>
+              <img src="images/hrc_t2_card.jpg" alt="HRC-1S-T2 일반 2점식" class="hero-showcase-img" />
+              <div class="hero-showcase-label">1S-T2 일반 2점식</div>
             </div>
             <div class="hero-showcase-item">
-              <img src="images/hrc_red_card.jpg" alt="HRC 6점식 송신기" class="hero-showcase-img" style="height:210px;" />
-              <div class="hero-showcase-label">1S 일반6점식 · 2S-2P 상하크립 · 2S 올크립</div>
+              <img src="images/hrc_red_card.jpg" alt="HRC 6점식 송신기" class="hero-showcase-img" />
+              <div class="hero-showcase-label">1S 일반 6점식<br>2S-2P 상하크립<br>2S 올크립</div>
             </div>
             <div class="hero-showcase-item">
-              <img src="images/hrc_yellow_card.jpg" alt="HRC 연단동 12점식 송신기" class="hero-showcase-img" style="height:230px;" />
-              <div class="hero-showcase-label">1S-MA 일반연단동 · 2S-MA 올크립연단동</div>
+              <img src="images/hrc_yellow_card.jpg" alt="HRC 연단동 12점식 송신기" class="hero-showcase-img" />
+              <div class="hero-showcase-label">1S-MA 일반 연단동<br>2S-MA 올크립 연단동</div>
             </div>
           </div>
         </div>
