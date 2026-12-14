@@ -80,6 +80,8 @@
       box-sizing: border-box;
       margin: 0;
       padding: 0;
+      word-break: keep-all;
+      overflow-wrap: break-word;
     }
 
     html {
@@ -247,6 +249,18 @@
       background: var(--accent);
       color: #000;
       border-color: var(--accent);
+    }
+
+    @media (max-width: 430px) {
+      .nav-actions .btn-phone {
+        display: none;
+      }
+      .nav-actions {
+        gap: 8px;
+      }
+      .brand-logo-img {
+        height: 30px;
+      }
     }
 
     .nav-cta {
@@ -596,17 +610,17 @@
 
     .product-img-wrap {
       background: #ffffff;
-      padding: 24px 20px;
+      padding: 48px 20px 18px;
       display: flex;
       align-items: center;
       justify-content: center;
       position: relative;
-      height: 250px;
+      height: 268px;
       border-bottom: 1px solid var(--border);
     }
 
     .product-img-wrap img {
-      max-height: 210px;
+      max-height: 198px;
       max-width: 90%;
       object-fit: contain;
       transition: transform 0.3s;
@@ -618,8 +632,9 @@
 
     .product-tag {
       position: absolute;
-      top: 14px;
-      left: 14px;
+      top: 12px;
+      left: 12px;
+      z-index: 2;
       background: var(--navy);
       color: #fbbf24;
       font-size: 11px;
@@ -631,11 +646,12 @@
 
     .product-speed-badge {
       position: absolute;
-      top: 14px;
-      right: 14px;
-      background: rgba(234, 88, 12, 0.1);
+      top: 12px;
+      right: 12px;
+      z-index: 2;
+      background: #fff7ed;
       color: var(--orange);
-      border: 1px solid rgba(234, 88, 12, 0.28);
+      border: 1px solid rgba(234, 88, 12, 0.32);
       font-size: 11px;
       font-weight: 700;
       padding: 4px 10px;
